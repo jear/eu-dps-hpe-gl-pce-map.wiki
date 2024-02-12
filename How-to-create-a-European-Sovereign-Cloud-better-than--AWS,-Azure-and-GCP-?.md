@@ -1,4 +1,4 @@
-How to create a European Sovereign Cloud better than  AWS, Azure and GCP ?
+
 
 
 Creating a European Sovereign Cloud that surpasses the offerings of major cloud providers like AWS, Azure, and GCP requires a strategic approach. Let’s explore some steps to achieve this:
