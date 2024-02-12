@@ -1,4 +1,4 @@
-# Contributing to the development of a European Sovereign Cloud involves collaboration, expertise, and dedication. Here are some ways you can contribute:
+Contributing to the development of a European Sovereign Cloud involves collaboration, expertise, and dedication. Here are some ways you can contribute:
 
 ## Advocacy and Awareness:
 Educate others about the importance of digital sovereignty and the need for a European cloud solution.
