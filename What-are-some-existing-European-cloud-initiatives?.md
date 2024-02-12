@@ -1,4 +1,4 @@
-# Let’s explore some existing European cloud initiatives that aim to strengthen digital sovereignty and promote secure, sustainable cloud infrastructures:
+Let’s explore some existing European cloud initiatives that aim to strengthen digital sovereignty and promote secure, sustainable cloud infrastructures:
 
 ## European Commission Cloud Strategy:
 The European Commission has adopted a cloud-first approach with a focus on secure hybrid multi-cloud services. [This strategy aligns with the overarching European Commission Digital Strategy](https://commission.europa.eu/publications/european-commission-cloud-strategy_en)[1](https://commission.europa.eu/publications/european-commission-cloud-strategy_en).
