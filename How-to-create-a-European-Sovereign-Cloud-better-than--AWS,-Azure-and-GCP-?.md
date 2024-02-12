@@ -1,4 +1,4 @@
-# Creating a European Sovereign Cloud that surpasses the offerings of major cloud providers like AWS, Azure, and GCP requires a strategic approach. Let’s explore some steps to achieve this:
+Creating a European Sovereign Cloud that surpasses the offerings of major cloud providers like AWS, Azure, and GCP requires a strategic approach. Let’s explore some steps to achieve this:
 
 ## Digital Sovereignty Commitment:
 Clearly define the principles and objectives of the European Sovereign Cloud. Prioritize data protection, privacy, and compliance with European regulations.
