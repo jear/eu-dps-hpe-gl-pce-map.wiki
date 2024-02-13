@@ -6,3 +6,8 @@ The only question I have written is the first one. Everything else has been gene
 
 [What are some existing European cloud initiatives?](https://github.com/jear/eu-dps-hpe-gl-pce-map/wiki/What-are-some-existing-European-cloud-initiatives%3F)
 
+[What is the Digital Agenda for Europe?](https://github.com/jear/eu-dps-hpe-gl-pce-map/wiki/What-is-the-Digital-Agenda-for-Europe%3F)
+
+[What is the Digital Single Market?](https://github.com/jear/eu-dps-hpe-gl-pce-map/wiki/What-is-the-Digital-Single-Market%3F)
+
+[What is the European Commission Digital Strategy?](https://github.com/jear/eu-dps-hpe-gl-pce-map/wiki/What-is-the-European-Commission-Digital-Strategy%3F)
