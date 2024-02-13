@@ -4,3 +4,5 @@ The only question I have written is the first one. Everything else has been gene
 
 [How can I contribute to the development of a European Sovereign Cloud?](https://github.com/jear/eu-dps-hpe-gl-pce-map/wiki/How-can-I-contribute-to-the-development-of-a-European-Sovereign-Cloud%3F)
 
+[What are some existing European cloud initiatives?](https://github.com/jear/eu-dps-hpe-gl-pce-map/wiki/What-are-some-existing-European-cloud-initiatives%3F)
+
